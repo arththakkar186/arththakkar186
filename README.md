@@ -24,6 +24,20 @@ My contributions:
 
 [Backend repo](https://github.com/UMGCCAPSTONE/AI_Inventory_Backend) · [Frontend repo](https://github.com/UMGCCAPSTONE/AI_Inventory_Frontend)
 
+### Projects
+
+Two networking projects from my 2021 Mohawk College diploma, rebuilt with full documentation, and five reference builds of the work I do day to day. Every repository uses fictional data only.
+
+| Project | What it shows | Built with |
+|---|---|---|
+| [Network design for an IT company](https://github.com/arththakkar186/network-design-it-company) | Office and branch network with an IP plan, VLANs, redundant core, firewall and VPN; configs generated from one design file and tested | Cisco IOS · OSPF · HSRP · Python |
+| [Building an email server](https://github.com/arththakkar186/email-server-lab) | Mail server, DNS, TLS and a self-configuring Thunderbird client in virtual machines | Postfix · Dovecot · BIND9 · Vagrant |
+| [SOX access evidence, reviewed with Claude](https://github.com/arththakkar186/sox-itgc-evidence-review) | Rules check every access event against its ticket; Claude reads only the notes; a person signs off | Python · Claude API · ServiceNow |
+| [ServiceNow knowledge ready for AI](https://github.com/arththakkar186/servicenow-kb-ai-readiness) | Current-version export, API count reconciliation, personal-data redaction and demand ranking | Python · ServiceNow API |
+| [Privileged access as code](https://github.com/arththakkar186/entra-pim-governance) | Just-in-time admin roles, access packages and access reviews, checked on every change | Entra ID · PIM · Graph PowerShell |
+| [Corporate iPhone and iPad baseline](https://github.com/arththakkar186/intune-ios-fleet-baseline) | Apple Business Manager enrollment, compliance, app protection and a monthly fleet report | Intune · ABM · PowerShell · Python |
+| [Site operations toolkit](https://github.com/arththakkar186/site-infra-ops-toolkit) | Backup restore verification, Windows patch compliance and validated switch onboarding | Python · PowerShell · Cisco IOS XE |
+
 ### Connect
 
 [Website](https://arththakkar186.github.io) · [LinkedIn](https://www.linkedin.com/in/arththakkar18) · arththakkar186@gmail.com
